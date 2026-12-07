@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Deliverable Review Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Client Deliverable Review Tracker</h1>
+        <p>Manage and track your project submissions</p>
+    </header>
+
+    <main>
+        <section class="form-container">
+            <h2>Submit Your Deliverable</h2>
+            <p class="description">
+                Enter your project details and GitHub repository link.
+            </p>
+
+            <form id="submissionForm">
+
+                <label for="projectTitle">Project Title</label>
+                <input
+                    type="text"
+                    id="projectTitle"
+                    placeholder="Enter project title"
+                    required
+                >
+
+                <label for="githubUrl">GitHub Repository URL</label>
+                <input
+                    type="url"
+                    id="githubUrl"
+                    placeholder="https://github.com/username/repository"
+                    required
+                >
+
+                <label for="summary">Short Summary</label>
+                <textarea
+                    id="summary"
+                    rows="4"
+                    placeholder="Describe your project briefly"
+                    required
+                ></textarea>
+
+                <button type="submit">Submit Deliverable</button>
+
+                <p id="message"></p>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Client Deliverable Review Tracker | LaunchEd Global Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
